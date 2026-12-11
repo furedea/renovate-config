@@ -8,8 +8,8 @@ Add one line to the repository's `renovate.json`:
 
 ```json
 {
-    "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-    "extends": ["github>furedea/renovate-config"]
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>furedea/renovate-config"]
 }
 ```
 
