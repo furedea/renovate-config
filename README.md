@@ -18,8 +18,11 @@ Repository-specific settings (custom managers, extra package rules) stay in that
 ## What the preset sets
 
 - `config:recommended`, a weekly schedule, pinned dependencies, and pinned GitHub Action digests
+- Renovate rebases its PR branches when they fall behind the base branch
+- Commit messages and PR titles follow Conventional Commits
+- Renovate's own auto-merge is disabled. CI can use `review-gate` and `furedea-auto-merge` to merge eligible PRs
 - Vulnerability alerts that open immediately and pick the lowest fixed version
-- A 7-day `minimumReleaseAge` for PyPI, crates.io, and npm packages, matching uv `exclude-newer` and pnpm `minimumReleaseAge`
+- A 7-day `minimumReleaseAge` for Go modules and packages from PyPI, crates.io, and npm, matching uv `exclude-newer` and pnpm `minimumReleaseAge`
 - No updates to `requires-python`; the lower bound is chosen by hand, and the exact version lives in `.python-version` and Nix
 - Nix and lock file maintenance
 - The Dependency Dashboard

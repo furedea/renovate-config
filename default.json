@@ -9,6 +9,9 @@
   ],
   "mode": "full",
   "dependencyDashboard": true,
+  "automerge": false,
+  "rebaseWhen": "behind-base-branch",
+  "semanticCommits": "enabled",
   "vulnerabilityAlerts": {
     "enabled": true,
     "labels": ["security"],
